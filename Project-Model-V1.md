@@ -1,8 +1,11 @@
 ![](https://github.com/vv111y/3P71Project/blob/master/chessEngine/chessEngineMap.png)
 
+***
+
 AI Engine = Searcher
 
 Searcher HAS Tree
+
 Tree HAS Nodes
 
 Searcher HAS uci interface
