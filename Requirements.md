@@ -24,6 +24,6 @@
 
 		Implementation
 			platform
-			program design (how decomposed, think OO)
+			program design (how decomposed, objects, etc)
 			coding particulars
 			credit code reused, ideas and tutorials used
