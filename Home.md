@@ -1,14 +1,14 @@
-#TOP
+##TOP
 lorem ipsum
 
-#PLAN
+##PLAN
 * pt
 * pt
 
-##TODO
+###TODO
 * item1
 * item2
 
-##NOTES
+###NOTES
 * note 1
 * note 2
