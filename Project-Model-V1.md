@@ -8,6 +8,8 @@ Searcher HAS Tree
 
 Tree HAS Nodes
 
+Tree HAS Root Node = current game state
+
 Searcher HAS uci interface
 
 Searcher USES evaluator
