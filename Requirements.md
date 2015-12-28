@@ -18,7 +18,7 @@
  
 ####REPORT (high mark value**)
 	BODY
-		Computer Opponent
+		AI Engine
 			heuristics used
 			algorithm discussion
 
