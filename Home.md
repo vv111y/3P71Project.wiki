@@ -14,4 +14,7 @@ lorem ipsum
 ---
 ###NOTES
 * note 1
-* note 2
+* final implementation:
+   * Windows
+   * Launch4j - wrap .jar file into .exe to use with any chess GUI
+   * bundle with Arena [Chess Arena](http://www.playwitharena.com/)
