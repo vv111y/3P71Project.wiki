@@ -17,7 +17,8 @@
 - [ ] Implement UCI (see UCI page)
 - [ ] Test
    - [ ] perft
-   - [ ] tournament runs
+   - [ ] debugging tournament runs
+   - [ ] get ELO rating via online tournament
 
 ####Report
 - [ ] email justin/prof re *Report* - what's in it
