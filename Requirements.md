@@ -2,12 +2,12 @@
 * All rules of chess
 * game search tree
 * alpha-beta pruning
-* emphasis evaluation function (research literature)
+* emphasis evaluation function (research literature)(high marks)
 * accept any initial board setup 
 * Ply can be set 1-4 (no bonus for over 4, but must go that high)
 * (small bonus) multi-threaded or other optimizations 
  
-####REPORT (high mark value**)
+####REPORT (high marks)
 	BODY
 		AI Engine
 			heuristics used
