@@ -1,4 +1,3 @@
-###Required
 ####Engine Implementation
 * All rules of chess
 * game search tree
