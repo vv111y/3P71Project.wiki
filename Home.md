@@ -11,6 +11,7 @@ lorem ipsum
    - [x] sub2
 - [ ] item2
 
+---
 ###NOTES
 * note 1
 * note 2
