@@ -15,6 +15,7 @@ lorem ipsum
 ###NOTES
 * note 1
 * final implementation:
-   * Windows
+   * Windows 64bit - for optimum bitboard implementation
    * Launch4j - wrap .jar file into .exe to use with any chess GUI
+   * java 8.x - for unsigned long integer support
    * bundle with [Chess Arena](http://www.playwitharena.com/)
