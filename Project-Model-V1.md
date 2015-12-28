@@ -11,4 +11,5 @@ Tree HAS Nodes
 Searcher HAS uci interface
 
 Searcher USES evaluator
+
 Searcher DOES treeSearch
