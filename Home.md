@@ -6,10 +6,10 @@ lorem ipsum
 * pt
 
 ###TODO
-[] item1
-   [] sub1
-   [X] sub2
-[] item2
+- [] item1
+   - [] sub1
+   - [X] sub2
+- [] item2
 
 ###NOTES
 * note 1
