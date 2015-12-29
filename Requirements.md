@@ -8,16 +8,8 @@
 * (small bonus) multi-threaded or other optimizations 
  
 ####REPORT **high marks**
-	BODY
-		AI Engine
-			heuristics used
-			algorithm discussion
+see Report wiki page
 
-		Implementation
-			platform
-			program design (how decomposed, objects, etc)
-			coding particulars
-			credit code reused, ideas and tutorials used
 ---
 ####features
 * GUI
