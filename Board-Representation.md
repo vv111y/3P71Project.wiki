@@ -21,3 +21,4 @@ Generation
      * or maybe bit boards should be global to class?
      * pieces in string array are converted to 1s in corresponding bitboard
        * I think logic crazy's understanding of substring is wrong, if I understand his code properly he's producing 65 bit strings where the 1 bit is off to the left by a single bit and then converting them to a long. Need to confirm though.
+       * easiest way to overcome is to just pass a substring of the first 64 bits. I believe the 65th bit will always be a 0 which shouldn't effect the outcome.
