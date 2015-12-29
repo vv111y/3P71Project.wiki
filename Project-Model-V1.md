@@ -2,16 +2,16 @@
 
 ***
 
-AI Engine = Searcher
+AI Engine = Player
 
-Searcher HAS Tree
+Player HAS Tree
 
 Tree HAS Nodes
 
 Tree HAS Root Node = current game state
 
-Searcher HAS uci interface
+Player IMPLEMENTS uci interface
 
-Searcher USES evaluator
+Player USES evaluator
 
-Searcher DOES treeSearch
+Player DOES selectMove
