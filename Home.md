@@ -16,6 +16,7 @@
     - [ ] newgame
     - [ ] isReady
     - [ ] setOptions?
+        - [ ] parse rest of line
 
 ---
 ####NOTES
