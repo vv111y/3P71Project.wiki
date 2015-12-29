@@ -1,4 +1,4 @@
-- [x] Git/ team synchronize - learn, shared todo list
+- [x] ~~Git/ team synchronize - learn, shared todo list~~
 - [ ] breakdown problem
    - [ ] names, interface
 - [ ] breakdown jobs
