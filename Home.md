@@ -10,15 +10,16 @@
 ####TODO Will
 - [ ] main, class Player
 - [ ] class UCI
-    - [ ] go method  
-    - [ ] position method
+    - [ ] go  
+    - [ ] stop
+    - [ ] position
     - [ ] newgame
     - [ ] isReady
     - [ ] setOptions?
 
 ---
 ####NOTES
-* note 1
+* Player creates separate thread for engine searching, keeps watching input.
 * final implementation:
    * Windows 64bit - for optimum bitboard implementation
    * Launch4j - wrap .jar file into .exe to use with any chess GUI
