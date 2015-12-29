@@ -20,4 +20,4 @@ Generation
    - function should take string array board representation along with all bitboards
      * or maybe bit boards should be global to class?
      * pieces in string array are converted to 1s in corresponding bitboard
-       * still not clear on how StringToBitboard function works???
+       * I think logic crazy's understanding of substring is wrong, if I understand his code properly he's producing 65 bit strings where the 1 bit is off to the left by a single bit and then converting them to a long. Need to confirm though.
