@@ -15,3 +15,9 @@ Pieces
       * _Q = queen_
       * _K = king_
 
+Generation
+   - Start with string array and have function create corresponding bitboards
+   - function should take string array board representation along with all bitboards
+     * or maybe bit boards should be global to class?
+     * pieces in string array are converted to 1s in corresponding bitboard
+       * still not clear on how StringToBitboard function works???
