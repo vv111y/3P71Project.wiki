@@ -14,4 +14,6 @@ Player IMPLEMENTS uci interface
 
 Player USES evaluator
 
+Player USES searchTree
+
 Player DOES selectMove
