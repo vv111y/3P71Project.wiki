@@ -26,6 +26,10 @@
 
 ####TODO Will
 - [ ] main, class Player
+- [ ] class Thinker
+    - [ ] constructor, init engine
+    - [ ] run method. Main engine code starts here
+    - [ ] bestMove. returns the best move available
 - [ ] class UCI
     - [ ] go  
     - [ ] stop
@@ -37,7 +41,8 @@
 
 ---
 ####NOTES
-* Player creates separate thread for engine searching, keeps watching input.
+* Player creates separate thread (object thinker) for engine searching, keeps watching input.
+* All output: use System.out.println
 * final implementation:
    * Windows 64bit - for optimum bitboard implementation
    * Launch4j - wrap .jar file into .exe to use with any chess GUI
