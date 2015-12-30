@@ -3,9 +3,20 @@
 * Nick: 
 
 ####TODO Nick
-- [ ] item1
-   - [ ] sub1
-   - [x] sub2
+- [ ] breakdown
+   - [x] board rep.
+   - [ ] generating moves
+      - [x] pawns 
+         - [x] en passant
+         - [x] promotions
+      - [x] sliding pieces
+         - [x] bishops
+         - [x] rooks
+         - [x] queens
+      - [ ] knights _(just needs to be typed)_
+      - [ ] king _(just needs to be typed)_
+         - [ ] castling
+      - [ ] white/black differences _(just needs to be typed)_
 
 ####TODO Will
 - [ ] main, class Player
