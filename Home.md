@@ -17,6 +17,12 @@
       - [ ] king _(just needs to be typed)_
          - [ ] castling
       - [ ] white/black differences _(just needs to be typed)_
+   - [ ] search eval
+      - [ ] minimax + alpha-beta
+      - [ ] iterative deepening
+      - [ ] heuristic function
+      - [ ] transposition tables
+         - [ ] zobrist keys
 
 ####TODO Will
 - [ ] main, class Player
