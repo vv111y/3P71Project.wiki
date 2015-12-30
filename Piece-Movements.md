@@ -46,16 +46,18 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
    - slider: position of current sliding pc.
    - result: all positions sliding pc can move
 
-* 2 for pawns (1 each for white and black)
-* 2 for knights (1 each for white and black)
-* 2 for king (1 each for white and black)
+* 1 for pawns
+* 1 for knights
+* 2 for king
+  - one for king moves
+  - one for all spaces opponent can move
 
 # Move generation
 * concatenate list of all possible moves
 * maintain history of moves made
 * search can be optimized by only looking between first and last destinations
 
-## Pawn Moves
+## Pawns
 
 ### Forward movements
 * 1 space
@@ -98,3 +100,44 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
     - all moves must be determined for all found
 * warning: don't forget to & with pieces that can't be captured
 
+## Knights
+* use mask for knights span of attack
+* shift bits of mask to wherever the knight is positioned
+* shift differs depending on where knight is positioned (if-else)
+   - >18   `knightSpan << (knightPos - 18)`
+   - <=18   `knightSpan >> (18 - knightPos)`
+* bits will wrap in shift, so columns must be cleared in order to prevent invalid moves
+   - `knightPos % 8 < 4 then !files_GH`
+   - `knightPos % 8 >= 4 then !files_AB`
+* shift is 18 because mask is created from knight placed on 18th square
+
+## Kings
+* similar to knights except
+   - kingPos > 9   `kingSpan << (kingPos - 9)`
+   - kingPos <= 9 `kingSpan >> (9 - kingPos)`
+* retains same blanking to avoid invalid move creations from wrapping
+* shift is 9 because mask is created from king placed at 9th position
+* need to determine all unsafe position for king to move
+   - bit board for all places opposing pieces can move to
+
+### Castling
+* maintain booleans for enabling/disabling castling
+   - if king moves castling is disabled
+   - if a rook moves castling is disabled in that direction
+* booleans must be passed to move generator to know if it should incl castling in move creation
+* king destinations: fileC (queen side) or fileG (king side)
+* rook destiniation: fileD (queen side) or fileF (king side)
+
+* Rules (taken from wikipedia: castling)
+  - The king and the chosen rook are on the player's first rank.
+  - Neither the king nor the chosen rook has previously moved.
+  - There are no pieces between the king and the chosen rook.
+  - The king is not currently in check.
+  - The king does not pass through a square that is attacked by an enemy piece.
+  - The king does not end up in check. (True of any legal move.)
+
+# Handling black and white movements
+* generalize functions to work on either white or black pieces by taking boards and variables as parameters
+* EXCEPTION: Pawns are direction dependent
+   - be sure to clear proper files for attacks
+   - be sure index +1 and -1 are assigned properly
