@@ -17,8 +17,16 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 ## Board Control
 * 2 Files: A & H
    - prevent bad pawn moves (File H -> File A)
-* 2 Ranks: 1 & 8
-   - used for pawn promotion
+   - hold 1's for each bit contained in given file
+* 4 Ranks
+   - 1 & 8
+      - used for pawn promotion
+      - hold 1's for each bit contained in given rank
+   - 4 & 5
+      - used for en passant
+      - hold 1's for each bit contained in given rank
+* 1 empty spaces
+   - hold 1's for each bit that does not have a pc
 
 ## Captures & Not Captures
 * 1 for spaces with black pcs that white can capture
@@ -29,3 +37,18 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
    - wP, wN, wB, wR, wQ, wK, bK (because you should never capture the opposing king)
 * 1 for spaces of pcs that black can't capture
    - bP, bN, bB, bR, bQ, bK, wK (because you should never capture the opposing king)
+
+## Piece moves
+* 1 for pawns
+   - incl: attack left + attack right + fwd move 1 space + fwd move 2 space
+* 1 for knights
+* 1 for bishops
+* 1 for rooks
+* 1 for queen
+* 1 for king
+ 
+
+# Move generation
+* concatinate list of all possible moves
+* maintain history of moves made
+* search can be optimized by only looking between first and last destinations
