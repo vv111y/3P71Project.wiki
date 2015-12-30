@@ -13,10 +13,10 @@
          - [x] bishops
          - [x] rooks
          - [x] queens
-      - [x] knights _(just needs to be typed)_
-      - [x] king _(just needs to be typed)_
+      - [x] knights
+      - [x] king
          - [x] castling
-      - [x] white/black differences _(just needs to be typed)_
+      - [x] white/black differences
    - [ ] search eval
       - [ ] minimax + alpha-beta
       - [ ] iterative deepening
