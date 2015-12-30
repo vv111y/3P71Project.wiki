@@ -35,17 +35,19 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 * 1 for spaces of pcs that black can't capture
    - bP, bN, bB, bR, bQ, bK, wK (because you should never capture the opposing king)
 
+
 ## Current Piece Positions
 - 6 white: pawn, knights, bishops, rooks, queen, king
 - 6 black: pawn, knights, bishops, rooks, queen, king
 
 ## Piece moves
+* 3 for sliding pieces (Bishops, Rooks, Queens)
+   - occupied: all positions occupied on current path
+   - slider: position of current sliding pc.
+   - result: all positions sliding pc can move
+
 * 2 for pawns (1 each for white and black)
-   - incl: attack left + attack right + fwd move 1 space + fwd move 2 space
 * 2 for knights (1 each for white and black)
-* 2 for bishops (1 each for white and black)
-* 2 for rooks (1 each for white and black)
-* 2 for queen (1 each for white and black)
 * 2 for king (1 each for white and black)
 
 # Move generation
@@ -53,7 +55,46 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 * maintain history of moves made
 * search can be optimized by only looking between first and last destinations
 
-# En Passant
-* need to know move history
-* if player moves pawn 2 spaces (to rank 4 or 5) and there is an enemy pawn in the next file
-   - opposing pawn can attack as if it only moved forward 1 rank
+## Pawn Moves
+
+### Forward movements
+* 1 space
+   - `>> 8` (white pawn)
+   - `<< 8` (black pawn)
+* 2 spaces
+   - `>> 16` (white pawn)
+   - `<< 16` (black pawn)
+   - 8 bit shift must also be empty
+
+### Attacks
+* left
+   - `>> 9` (white pawn)
+   - `<< 7` (black pawn)
+* right
+   - `>> 7` (white pawn)
+   - `<< 9` (black pawn)
+* en passant
+
+### En Passant
+* if player moves pawn 2 spaces, to rank 4 (black pawn) or 5 (white pawn), and there is an enemy pawn in an adjacent file
+   - opposing pawn can attack as if player only moved forward 1 rank
+* ~~need to know move history~~
+* if player makes move creating opportunity then bitboard is generated masking file it is possible in
+
+## Sliding Pieces (Bishops, Rooks, Queens)
+* hyperbole quintessence
+    - sliding in negative index direction: `occupied XOR (occupied - 2*slider)`
+    - sliding in positive index direction: `occupied XOR !(!occupied - 2*!slider)`
+* occupied has to be multiplied by a mask for ray mask
+    - horizontal: rank
+       - rook, queen
+    - vertical: file
+       - rook, queen
+    - diagonals: diagonal and antidiagonals
+       - bishop, queen
+       - diagonal goes top left to bottom right
+       - antidiagonal goes top right to bottom left
+* outer loop goes through entire board to find all pcs of each type
+    - all moves must be determined for all found
+* warning: don't forget to & with pieces that can't be captured
+
