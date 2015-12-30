@@ -5,7 +5,7 @@
 ####TODO Nick
 - [ ] breakdown
    - [x] board rep.
-   - [ ] generating moves
+   - [x] generating moves
       - [x] pawns 
          - [x] en passant
          - [x] promotions
@@ -13,10 +13,10 @@
          - [x] bishops
          - [x] rooks
          - [x] queens
-      - [ ] knights _(just needs to be typed)_
-      - [ ] king _(just needs to be typed)_
-         - [ ] castling
-      - [ ] white/black differences _(just needs to be typed)_
+      - [x] knights _(just needs to be typed)_
+      - [x] king _(just needs to be typed)_
+         - [x] castling
+      - [x] white/black differences _(just needs to be typed)_
    - [ ] search eval
       - [ ] minimax + alpha-beta
       - [ ] iterative deepening
