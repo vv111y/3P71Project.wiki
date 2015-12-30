@@ -1,5 +1,7 @@
 Boards
    - 12 total (6 per side, 1 for each piece type)
+     * not true... many bit boards will be needed to track attack positions, avoid errors, etc. more info contained on moves page.
+     * will be updated as details for other parts of engine are determined
    - long datatype (64 bits)
      * each bit represents a board square
      * 0 = top left, 63 = bottom right
