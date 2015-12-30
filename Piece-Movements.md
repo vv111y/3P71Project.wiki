@@ -10,9 +10,6 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 ```
 
 # Bitboards Required
-## Pieces
-- 6 white: pawn, knights, bishops, rooks, queen, king
-- 6 black: pawn, knights, bishops, rooks, queen, king
 
 ## Board Control
 * 2 Files: A & H
@@ -38,17 +35,21 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 * 1 for spaces of pcs that black can't capture
    - bP, bN, bB, bR, bQ, bK, wK (because you should never capture the opposing king)
 
+## Current Piece Positions
+- 6 white: pawn, knights, bishops, rooks, queen, king
+- 6 black: pawn, knights, bishops, rooks, queen, king
+
 ## Piece moves
-* 1 for pawns
+* 2 for pawns (1 each for white and black)
    - incl: attack left + attack right + fwd move 1 space + fwd move 2 space
-* 1 for knights
-* 1 for bishops
-* 1 for rooks
-* 1 for queen
-* 1 for king
+* 2 for knights (1 each for white and black)
+* 2 for bishops (1 each for white and black)
+* 2 for rooks (1 each for white and black)
+* 2 for queen (1 each for white and black)
+* 2 for king (1 each for white and black)
  
 
 # Move generation
-* concatinate list of all possible moves
+* concatenate list of all possible moves
 * maintain history of moves made
 * search can be optimized by only looking between first and last destinations
