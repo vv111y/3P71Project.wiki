@@ -47,9 +47,13 @@ n ^ m    bits in n **OR** m that are 1 **BUT NOT BOTH** are retained as 1s in re
 * 2 for rooks (1 each for white and black)
 * 2 for queen (1 each for white and black)
 * 2 for king (1 each for white and black)
- 
 
 # Move generation
 * concatenate list of all possible moves
 * maintain history of moves made
 * search can be optimized by only looking between first and last destinations
+
+# En Passant
+* need to know move history
+* if player moves pawn 2 spaces (to rank 4 or 5) and there is an enemy pawn in the next file
+   - opposing pawn can attack as if it only moved forward 1 rank
