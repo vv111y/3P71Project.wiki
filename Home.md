@@ -18,7 +18,7 @@
          - [x] castling
       - [x] white/black differences
    - [ ] search eval
-      - [ ] minimax + alpha-beta
+      - [ ] minimax + alpha-beta _(needs to be typed)_
       - [ ] iterative deepening
       - [ ] heuristic function
       - [ ] transposition tables
