@@ -25,19 +25,18 @@
          - [ ] zobrist keys
 
 ####TODO Will
-- [ ] main, class Player
-- [ ] class Thinker
-    - [ ] constructor, init engine
-    - [ ] run method. Main engine code starts here
-    - [ ] bestMove. returns the best move available
-- [ ] class UCI
+- [ ] class Player: main, uci implementation
     - [ ] go  
     - [ ] stop
     - [ ] position
     - [ ] newgame
     - [ ] isReady
     - [ ] setOptions?
-        - [ ] parse rest of line
+- [ ] class Thinker
+    - [ ] constructor, init engine
+    - [ ] run method. Main engine code starts here
+    - [ ] bestMove. returns the best move available
+
 
 ---
 ####NOTES
