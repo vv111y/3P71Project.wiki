@@ -40,6 +40,7 @@
 
 ---
 ####NOTES
+* UCI not case-sensitive
 * Player creates separate thread (object thinker) for engine searching, keeps watching input.
 * All output: use System.out.println
 * final implementation:
