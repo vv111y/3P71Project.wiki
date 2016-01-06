@@ -26,17 +26,21 @@
 
 
 ####TODO Will
-- [ ] class Player: main, uci implementation
-    - [ ] go  
-    - [ ] stop
-    - [ ] position
-    - [ ] newgame
-    - [ ] isReady
-    - [ ] setOptions?
+- [x] class Player: main, uci implementation
+    - [x] go  
+    - [x] stop
+    - [x] position
+    - [x] newgame
+    - [x] isReady
+    - [ ] ~~setOptions?~~
 - [ ] class Thinker
-    - [ ] constructor, init engine
+    - [x] constructor, init engine
     - [ ] run method. Main engine code starts here
-    - [ ] bestMove. returns the best move available
+    - [ ] timer. (other search options?)
+    - [ ] ~~bestMove. returns the best move available~~
+- [ ] DEBUG
+    - [ ] perft in player class. use console
+    - [ ] games on arena
 
 
 ---
