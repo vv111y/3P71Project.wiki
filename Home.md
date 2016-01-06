@@ -3,26 +3,27 @@
 * Nick: 
 
 ####TODO Nick
+- [ ] code
+   - [ ] BoardNode
+      - [ ] create children
+      - [ ] comment
+   - [ ] SearchTree
+      - [ ] convert pseudocode
+      - [ ] comment
+- [ ] review
+   - [ ] Class MoveList
+      - [ ] math 
+   - [ ] makeMove, makeMoveEP, makeMoveCastle in Class Board
+      - [ ] math
+
+
 - [ ] breakdown
-   - [x] board rep.
-   - [x] generating moves
-      - [x] pawns 
-         - [x] en passant
-         - [x] promotions
-      - [x] sliding pieces
-         - [x] bishops
-         - [x] rooks
-         - [x] queens
-      - [x] knights
-      - [x] king
-         - [x] castling
-      - [x] white/black differences
    - [ ] search eval
-      - [ ] minimax + alpha-beta _(needs to be typed)_
-      - [ ] iterative deepening
-      - [ ] heuristic function
-      - [ ] transposition tables
-         - [ ] zobrist keys
+      - [ ] iterative deepening (OPTIONAL)
+      - [ ] transposition tables (OPTIONAL)
+         - [ ] zobrist keys (OPTIONAL)
+
+
 
 ####TODO Will
 - [ ] class Player: main, uci implementation
@@ -48,3 +49,25 @@
    * Launch4j - wrap .jar file into .exe to use with any chess GUI
    * java 8.x - for unsigned long integer support
    * bundled with [Chess Arena](http://www.playwitharena.com/)
+
+
+
+---
+#####Nick TODO DONE
+- [ ] breakdown
+   - [x] board rep.
+   - [x] generating moves
+      - [x] pawns 
+         - [x] en passant
+         - [x] promotions
+      - [x] sliding pieces
+         - [x] bishops
+         - [x] rooks
+         - [x] queens
+      - [x] knights
+      - [x] king
+         - [x] castling
+      - [x] white/black differences
+   - [ ] search eval
+      - [x] minimax + alpha-beta _(needs to be typed)_
+      - [x] heuristic function
