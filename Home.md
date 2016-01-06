@@ -41,6 +41,7 @@
 - [ ] DEBUG
     - [ ] perft in player class. use console
     - [ ] games on arena
+- [ ] Report
 
 
 ---
