@@ -1,7 +1,3 @@
-####PLAN
-* Will: enough to run engine in gui: main, uci
-* Nick: 
-
 ####TODO Nick
 - [ ] code
    - [ ] BoardNode
